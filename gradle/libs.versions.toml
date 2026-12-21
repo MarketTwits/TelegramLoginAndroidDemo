@@ -18,7 +18,7 @@ lottie = "6.7.1"
 libphonenumber = "9.0.45"
 credentials = "1.6.0"
 kotlinxCoroutinesTest = "1.11.0"
-json = "20260814"
+json = "20261213"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
